@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Carte de visite — Nesrine TAZI</title>
+  <style>
+    :root{
+      --bg: #f4f0e8;   /* beige doux */
+      --fg: #1a1a1a;   /* texte principal */
+      --sub:#6b6b6b;   /* texte secondaire */
+      --accent:#0b1b3b;/* bleu MGT option */
+      --card:#ffffff;  /* fond carte */
+    }
+    *{box-sizing:border-box}
+    html,body{
+      margin:0;padding:0;background:var(--bg);color:var(--fg);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height:1.4;
+    }
+    .wrap{
+      min-height:100svh; display:flex; align-items:center; justify-content:center;
+      padding:clamp(16px,4vw,48px);
+    }
+    .card{
+      width:min(680px,100%);
+      background:var(--card);
+      border-radius:20px;
+      box-shadow:0 20px 60px rgba(0,0,0,.08);
+      overflow:hidden;
+      border:1px solid rgba(0,0,0,.06);
+    }
+    .banner{
+      height:10px; width:100%;
+      background:linear-gradient(90deg, #c9b79c, #e9dfcf, #c9b79c);
+    }
+    .inner{ padding: clamp(20px, 4vw, 40px); }
+    h1{
+      font-size: clamp(24px, 4.2vw, 36px);
+      margin: 0 0 6px 0; letter-spacing:.4px;
+    }
+    .role{
+      margin:0 0 18px 0; color:var(--sub); font-weight:500;
+    }
+    .grid{
+      display:grid; gap:12px;
+      grid-template-columns: 24px 1fr;
+      align-items:center;
+      margin-top:10px;
+    }
+    .icon{
+      width:24px;height:24px; display:grid; place-items:center;
+      color:var(--accent);
+    }
+    a{
+      color:var(--fg); text-decoration:none; border-bottom:1px dashed rgba(0,0,0,.25);
+    }
+    a:hover{ border-bottom-color: transparent; }
+    .addr{ white-space: pre-line; }
+    .cta{
+      margin-top:24px; display:flex; gap:12px; flex-wrap:wrap;
+    }
+    .btn{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:10px 14px; border-radius:12px; border:1px solid rgba(0,0,0,.12);
+      background:#fff; cursor:pointer; text-decoration:none; font-weight:600;
+      box-shadow:0 6px 20px rgba(0,0,0,.06);
+    }
+    .btn:active{ transform: translateY(1px); }
+    @media print{
+      body{ background:#fff; }
+      .wrap{ padding:0; }
+      .card{ box-shadow:none; border:1px solid #ccc; }
+      .banner{ height:6px; }
+      .btn{ display:none; }
+    }
+    .foot{
+      text-align:center; font-size:12px; color:var(--sub);
+      margin: 10px 0 0 0; padding-bottom:6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <article class="card" itemscope itemtype="https://schema.org/Person">
+      <div class="banner" aria-hidden="true"></div>
+      <div class="inner">
+        <h1 itemprop="name">Nesrine <strong>TAZI</strong></h1>
+        <p class="role" itemprop="jobTitle">Consultante — Solutions &amp; Opérations</p>
+
+        <div class="grid">
+          <div class="icon" aria-hidden="true">📧</div>
+          <div><a href="mailto:ntz.solutions@outlook.fr" itemprop="email">ntz.solutions@outlook.fr</a></div>
+
+          <div class="icon" aria-hidden="true">📞</div>
+          <div><a href="tel:+33652862906" itemprop="telephone">+33&nbsp;6&nbsp;52&nbsp;86&nbsp;29&nbsp;06</a></div>
+
+          <div class="icon" aria-hidden="true">📍</div>
+          <div class="addr" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+            <span itemprop="streetAddress">200 rue de la Croix Nivert</span>
+            <br><span itemprop="postalCode">75015</span> <span itemprop="addressLocality">Paris</span>
+          </div>
+        </div>
+
+        <div class="cta">
+          <a class="btn" href="mailto:ntz.solutions@outlook.fr">Écrire un email</a>
+          <a class="btn" href="tel:+33652862906">Appeler</a>
+          <a class="btn" href="https://sarlmgt.github.io/Carte-MGT-/" target="_blank" rel="noopener">Voir la carte MGT</a>
+        </div>
+      </div>
+      <p class="foot">Carte de visite numérique — générée pour usage privé</p>
+    </article>
+  </div>
+</body>
+</html>
